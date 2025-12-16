@@ -1,0 +1,11 @@
+
+Installation-
+================
+pip install fastapi[standard]
+pip install uvicorn[standard]
+
+
+To run -
+=========
+fastapi dev main.py
+uvicorn main:app --reload
